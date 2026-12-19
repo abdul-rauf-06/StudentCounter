@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Student Counter"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add a New Student"
+        android:textSize="18sp"
+        android:textColor="#555555"
+        android:layout_marginBottom="35dp"/>
+
+    <EditText
+        android:id="@+id/etStudentName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Student Name"
+        android:textColor="#333333"
+        android:textColorHint="#999999"
+        android:textStyle="normal"
+        android:textSize="16sp"
+        android:inputType="textPersonName"
+        android:padding="15dp"
+        android:backgroundTint="#3949AB"/>
+
+    <EditText
+        android:id="@+id/etSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Section"
+        android:textColor="#333333"
+        android:textColorHint="#999999"
+        android:textStyle="normal"
+        android:textSize="16sp"
+        android:inputType="text"
+        android:padding="15dp"
+        android:layout_marginTop="18dp"
+        android:backgroundTint="#3949AB"/>
+    <Button
+        android:id="@+id/btnSaveStudent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Student"
+        android:textSize="16sp"
+        android:layout_marginTop="30dp"/>
+
+    <Button
+        android:id="@+id/btnViewStudents"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Students"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "699106549637",
+    "project_id": "studentcounter-64adb",
+    "storage_bucket": "studentcounter-64adb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699106549637:android:7f7403ebeea286302e2eec",
+        "android_client_info": {
+          "package_name": "com.example.studentcounter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA67aJfMeJ7j-pHN6quPuJHDaW0HdPl-Ts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
