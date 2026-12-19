@@ -44,7 +44,4 @@ Document: `students`
 Field:
 - `lastStudentNumber`
 
-## Developed For
-Mobile Application Development (CS02310)  
-University of Lahore  
-Fall 2026
+
